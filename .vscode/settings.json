@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "backend/venv/Scripts/python",
+  "editor.formatOnSave": true,
+  "python.analysis.autoImportCompletions": true,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true
+  }
+}
